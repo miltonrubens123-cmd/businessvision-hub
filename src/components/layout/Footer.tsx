@@ -92,17 +92,7 @@ export default function ServicePage() {
         buttonText="Solicitar Demonstração"
       />
 
-      <div className="mx-auto mt-10 max-w-7xl border-t border-white/5 pt-6 text-xs">
-        © {new Date().getFullYear()} Business Vision. Todos os direitos reservados.
-      </div>
-
-      <div className="mx-auto mt-4 max-w-7xl text-xs leading-relaxed">
-        <p>Business Vision — Consultoria e Tecnologia</p>
-        <p>Razão social: 59.612.982 MILTON RUBENS COSTA PINTO</p>
-        <p>CNPJ: 59.612.982/0001-15</p>
-        <p>Santarém – Pará – Brasil</p>
-      </div>
-    </footer>
+      <Footer />
     </main>
   );
 }
