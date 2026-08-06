@@ -1,4 +1,6 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+
 import { Hero } from "@/components/sections/Hero";
 import { Challenges } from "@/components/sections/Challenges";
 import { EcosystemFlow } from "@/components/sections/EcosystemFlow";
@@ -16,6 +18,7 @@ export default function Home() {
       <Results />
       <Demos />
       <Segments />
+      <Footer />
     </main>
   );
 }
